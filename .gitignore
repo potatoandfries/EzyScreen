@@ -1,0 +1,32 @@
+# Build output
+EzyWallpaper.exe
+*.exe
+*.o
+*.obj
+
+# Image files (personal photos - don't commit these)
+images/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.tif
+
+# Config with local paths
+config.ini
+
+# VS Code settings
+.vscode/
+
+# Windows temp files
+*.tmp
+Thumbs.db
+
+# Build scripts (local)
+build.bat
+build_test.bat
+debug_build.bat
+build.ps1
+simple_test.cpp
